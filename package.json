@@ -1,12 +1,27 @@
 {
   "name": "@diademwom/react-icon-resolver",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "React components and hooks for rendering @diademwom/icon-resolver results.",
   "author": "Shalar",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Shalar/react-icon-resolver.git"
+  },
+  "homepage": "https://github.com/Shalar/react-icon-resolver#readme",
+  "bugs": {
+    "url": "https://github.com/Shalar/react-icon-resolver/issues"
+  },
+  "keywords": [
+    "react",
+    "icons",
+    "dashboard",
+    "icon-resolver",
+    "font-awesome",
+    "svg"
+  ],
+  "engines": {
+    "node": ">=22"
   },
   "type": "module",
   "sideEffects": false,
@@ -21,10 +36,11 @@
   "files": [
     "dist",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "publishConfig": {
-    "registry": "https://registry.example.invalid/"
+    "access": "public"
   },
   "scripts": {
     "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",

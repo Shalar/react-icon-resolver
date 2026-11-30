@@ -15,8 +15,9 @@ File Index
 - src/useFontAwesomeKit.ts: Loads a Font Awesome kit script once per page
 - src/index.ts: Public exports
 - test/: vitest + jsdom + Testing Library suites, using the real published core
-- package.json / tsconfig*.json / eslint.config.js / vitest.config.ts: tooling; publishConfig targets Verdaccio
-- .npmrc: maps @diademwom to Verdaccio (no token)
+- package.json / tsconfig*.json / eslint.config.js / vitest.config.ts: tooling; published publicly to npmjs (publishConfig access: public)
+- .github/workflows: CI (Node 22 and 24) and release (npm trusted publishing on v* tags)
+- CHANGELOG.md: release notes
 - LICENSE: MIT, © Shalar
 
 Last Updated: 2026-11-24

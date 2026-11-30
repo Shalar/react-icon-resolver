@@ -5,12 +5,6 @@ results. Resolution stays in the core; this package renders each result kind the
 
 ## Install
 
-Published privately on Verdaccio for now. Add this to your app's `.npmrc` (keep the token in `~/.npmrc`):
-
-```ini
-@diademwom:registry=https://registry.example.invalid/
-```
-
 ```sh
 npm install @diademwom/react-icon-resolver @diademwom/icon-resolver
 ```
